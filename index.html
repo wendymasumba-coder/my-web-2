@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Digital Programming Services — Lusaka</title>
+  <meta name="description" content="Digital programming services based in Lusaka, Zambia. Contact: 0975272773" />
+  <style>
+    :root{--accent:#2563eb;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;line-height:1.45;margin:0;color:#111;background:#f8fafc}
+    .container{max-width:900px;margin:36px auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:54px;height:54px;display:grid;place-items:center;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7c3aed);color:white;font-weight:700}
+    h1{font-size:20px;margin:0}
+    p.lead{color:var(--muted);margin:6px 0 0}
+    .card{background:white;border-radius:12px;padding:20px;margin-top:20px;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+    .service{padding:14px;border-radius:10px;border:1px solid #eef2ff;background:linear-gradient(180deg,rgba(255,255,255,0.6),transparent)}
+    .service h3{margin:8px 0 6px;font-size:15px}
+    .service p{margin:0;color:var(--muted);font-size:14px}
+    .contact{display:flex;flex-direction:column;gap:8px}
+    a.btn{display:inline-block;padding:10px 14px;border-radius:8px;text-decoration:none;color:white;background:var(--accent);font-weight:600}
+    footer{margin-top:24px;text-align:center;color:var(--muted);font-size:13px}
+    @media (max-width:560px){.brand{gap:10px}.logo{width:48px;height:48px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">DP</div>
+        <div>
+          <h1>Digital Programming Services</h1>
+          <p class="lead">Simple, modern software — based in Lusaka, Zambia</p>
+        </div>
+      </div>
+      <div style="text-align:right">
+        <div style="font-weight:700">Womba Masumba</div>
+        <div style="color:var(--muted)">Lusaka, Zambia</div>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2 style="margin:0 0 8px">What we do</h2>
+      <p style="margin:0 0 14px;color:var(--muted)">We build websites, web apps, and automation tools for small businesses and individuals. Clean code, fast delivery, and easy maintenance.</p>
+
+      <div class="grid">
+        <div class="service">
+          <div style="font-size:20px">⚙️</div>
+          <h3>Web Development</h3>
+          <p>Landing pages, corporate sites, and dynamic web apps using modern standards.</p>
+        </div>
+
+        <div class="service">
+          <div style="font-size:20px">📱</div>
+          <h3>Frontend & UI</h3>
+          <p>Responsive, accessible interfaces that look great on phones and desktops.</p>
+        </div>
+
+        <div class="service">
+          <div style="font-size:20px">🔒</div>
+          <h3>Automation & Tools</h3>
+          <p>Small scripts and integrations that save time—data imports, reports, and more.</p>
+        </div>
+
+        <div class="service">
+          <div style="font-size:20px">🛠️</div>
+          <h3>Maintenance & Support</h3>
+          <p>Bug fixes, hosting help, and routine updates so your site stays healthy.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2 style="margin:0 0 8px">Contact</h2>
+      <div class="contact">
+        <div style="font-weight:700">Call / WhatsApp</div>
+        <a class="btn" href="tel:+260975272773">0975272773</a>
+
+        <div style="margin-top:10px;color:var(--muted)">Or email</div>
+        <a href="mailto:hello@digitalservices.example">masumbawomba@gmail.com</a>
+
+        <p style="margin:12px 0 0;color:var(--muted)">Prefer a demo or quote? Send a short message with your project idea and budget.</p>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Digital Programming Services — Lusaka, Zambia · Phone: 0975272773
+    </footer>
+  </div>
+
+  <script>
+    // small script to fill the year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
